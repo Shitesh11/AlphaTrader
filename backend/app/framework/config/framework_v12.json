@@ -1,0 +1,22 @@
+{
+  "framework": "Portfolio Framework",
+  "version": "12.0",
+
+  "weights": {
+    "technical": 25,
+    "fundamental": 20,
+    "news": 15,
+    "momentum": 15,
+    "valuation": 10,
+    "sector": 10,
+    "risk": 5
+  },
+
+  "decision_thresholds": {
+    "strong_buy": 90,
+    "buy": 75,
+    "hold": 55,
+    "sell": 35,
+    "strong_sell": 0
+  }
+}

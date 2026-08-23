@@ -1,0 +1,23 @@
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+.kite_access_token
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# macOS
+.DS_Store
+
+# Logs
+*.log

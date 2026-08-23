@@ -1,0 +1,13 @@
+:8002 {
+    @authorized {
+        header X-Kite-Bridge-Key "kite-bridge-dev-key"
+    }
+
+    handle @authorized {
+        reverse_proxy 127.0.0.1:8001 {
+            header_up Host 127.0.0.1:8001
+        }
+    }
+
+    respond "Unauthorized" 401
+}
